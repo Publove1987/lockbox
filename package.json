@@ -1,0 +1,20 @@
+{
+  "name": "lockbox",
+  "version": "0.1.0",
+  "description": "Encrypted local secrets store for dev environments. Like a password manager for your .env files.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "lockbox": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts"
+  },
+  "keywords": ["secrets", "config", "encryption", "env", "vault", "credentials"],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0"
+  }
+}
